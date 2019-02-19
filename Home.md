@@ -7,3 +7,5 @@ First import the component using one of the release [binaries](https://github.co
 
 If you would like to see the component in an example install the included solution, [svyCanvasExample.servoy](https://github.com/Servoy/svycanvas/releases).
 
+# Example Usage
+First add the component to a form by dragging it into the form using the Palette Wizard.  It should be under Canvas (Canvas).
