@@ -15,6 +15,7 @@ First add the component to a form by dragging it into the form using the Palette
 ## Method Summary
 ### onClick
 Returns the item ID and object selected.
+
 **Params**
 
 Type | Name | Summary | Required
