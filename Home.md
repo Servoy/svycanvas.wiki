@@ -9,3 +9,29 @@ If you would like to see the component in an example install the included soluti
 
 # Example Usage
 First add the component to a form by dragging it into the form using the Palette Wizard.  It should be under Canvas (Canvas).
+
+# API Documentation 
+
+## Method Summary
+### onClick
+Returns the item ID and object selected.
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+String| id | ID of selected object if it has one. | Optional
+Object| object | returns object selected.  | Required
+
+### onModified
+When canvas is modified execute this handler.
+
+## Component Properties
+
+Type | Name | Summary | Required
+--- |--- | --- | ---
+Array<canvasObjects> | canvasObjects | An array of canvas objects to be display | Optional
+Object | canvasOptions | Options for the canvas | Optional
+Number | gridSize | The grid size to use | Required if you are showing the grid.
+String | showGrid | Whether or not to show a grid on the canvas. | Optional
+String | snapToGrid | Whether or not to try and snap objects to a grid.  | Optional
+String | useStaticCanvas | Use a static canvas which has no interaction | Optional
