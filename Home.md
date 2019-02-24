@@ -32,6 +32,9 @@ Type | Name | Summary | Required
 --- |--- | --- | ---
 Array<canvasObjects> | canvasObjects | An array of canvas objects to be display | Optional
 Object | canvasOptions | Options for the canvas | Optional
+
+
+
 Number | gridSize | The grid size to use | Required if you are showing the grid.
 String | showGrid | Whether or not to show a grid on the canvas. | Optional
 String | snapToGrid | Whether or not to try and snap objects to a grid.  | Optional
