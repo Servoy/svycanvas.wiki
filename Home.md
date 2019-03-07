@@ -26,6 +26,17 @@ Object| object | returns object selected.  | Required
 ### onModified
 When canvas is modified execute this handler.
 
+### ZoomOnPoint
+Zoom on a particular point.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+Number| x | X coordinate | Required
+Number| y | Y coordinate | Required
+Number| zoomLevel | How far to zoom (0+)  | Required
+
 ## Component Properties
 
 Type | Name | Summary | Required
