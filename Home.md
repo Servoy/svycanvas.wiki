@@ -55,4 +55,4 @@ Boolean | skipTargetFind | disable selection of all objects | optional
 Boolean | hasRotatingPoint | disable rotation for objects | optional
 Boolean | renderOnAddRemove | Performance setting | optional
 Boolean | skipOffscreen | Hide drawing elements off-screen | optional
-Boolean | ZoomOnMouseScroll | Zoom on active coordinate with mouse wheel. | optional
+Boolean | ZoomOnMouseScroll | Zoom on active coordinate with mouse wheel | optional
