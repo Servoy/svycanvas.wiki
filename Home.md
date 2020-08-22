@@ -129,5 +129,20 @@ Number | top | Top position of object from y-axis | optional
 Number | rx | rx position of object from x-axis | optional
 Number | ry | ry position of object from y-axis | optional
 Color | stroke | Stroke color of an object | optional
-
+String | id | Identifier for object ( if not filled the object cannot be used with handler events) | optional
+Number | scaleX | Scale of object for width (default 1.0) | optional
+Number | scaleY | Scale of object for height (default 1.0) | optional
+String | text | Text of object, only applies if objectType is 'Text' | optional
+String | textAlign | Alignment of text object, only applies if objectType is 'Text' (default left) | optional
+String | fontSize | Font size of text, only applies if objectType is 'Text' | optional
+String | fontFamily | Font family, only applies if objectType is 'Text' | optional
+Number | angle | Angle of object | optional
+String | mediaName | Use an image or media with object, only applies if objectType is 'Image'| optional
+String | spriteName | Use an sprite with object, only applies if objectType is 'Image'| optional
+Number | spriteWidth | Sprite width, only applies if objectType is 'Image'| optional
+Number | spriteHeight | Sprite height, only applies if objectType is 'Image'| optional
+Number | spriteIndex | Sprite index, only applies if objectType is 'Image'| optional
+Number | frameTime | Sprite frametime, only applies if objectType is 'Image'| optional
+Boolean | selectable | Allows an element to be selected and manipulated (default true) | optional
+Boolean | custom_data | Add additional data to an object  | optional
 
