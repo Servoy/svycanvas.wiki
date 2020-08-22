@@ -12,8 +12,18 @@ First add the component to a form by dragging it into the form using the Palette
 
 # API Documentation 
 
-## Method Summary
+## Event Handlers
 ### onClick
+Returns the item ID and object selected.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+String| id | ID of selected object if it has one. | Optional
+Object| object | returns object selected.  | Required
+
+### onLongPress
 Returns the item ID and object selected.
 
 **Params**
@@ -25,6 +35,53 @@ Object| object | returns object selected.  | Required
 
 ### onModified
 When canvas is modified execute this handler.
+
+### onReady
+Fires when canvas has completed initial rendering
+
+## API Methods
+
+### addObject
+Add an object to canvas
+
+### copySelectedObject
+Copies selected object on canvas
+
+### updateObject
+Update an object
+
+### removeObject
+Remove an object
+
+### clearCanvas
+Clear the canvas
+
+### startAnimate
+Start animations
+
+### stopAnimate
+Stop animations
+
+### getSelectedObject
+Return selected object
+
+### setSelectedObject
+Select an object on the canvas
+
+### saveCanvas
+Return current canvas as JSON String
+
+### loadCanvas
+Draw a canvas using JSON String
+
+### saveAsImage
+Return current canvas as an Image
+
+### bringToFront
+Bring selected element to top of canvas
+
+### rotate
+Rotate the entire canvas and it's objects
 
 ### ZoomOnPoint
 Zoom on a particular point.
@@ -55,4 +112,22 @@ Boolean | skipTargetFind | disable selection of all objects | optional
 Boolean | hasRotatingPoint | disable rotation for objects | optional
 Boolean | renderOnAddRemove | Performance setting | optional
 Boolean | skipOffscreen | Hide drawing elements off-screen | optional
-Boolean | ZoomOnMouseScroll | Zoom on active coordinate with mouse wheel | optional
+Boolean | animationSpeed | Speed to run animations | optional
+
+## canvasObject 
+Type | Name | Summary | Required
+--- |--- | --- | ---
+String | objectType | Type of object (Circle,Rectangle,Triangle,Image,Text,Group) | required
+array<Objects> | objects | An array of objects, used if objectType is 'Group | optional
+Color | fill | Color fill (default none) | optional
+String | opacity | Opacity of object (default 1.0) | optional
+Number | width | Width of object (default 0) | optional
+Number | height | Height of object (default 0) | optional
+Number | radius | Radius of object (default 0) | optional
+Number | left | Left position of object from x-axis | optional
+Number | top | Top position of object from y-axis | optional
+Number | rx | rx position of object from x-axis | optional
+Number | ry | ry position of object from y-axis | optional
+Color | stroke | Stroke color of an object | optional
+
+
